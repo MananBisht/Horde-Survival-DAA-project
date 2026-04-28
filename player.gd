@@ -27,7 +27,7 @@ var maxSt = 100
 var st = 100
 var drainSt = 5
 var gainSt = 8
-var speedSt =  120
+var speedSt =  90
 var speedBs = 50
 
 func _ready():

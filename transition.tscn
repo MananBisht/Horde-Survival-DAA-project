@@ -1,0 +1,50 @@
+[gd_scene load_steps=3 format=3 uid="uid://dfhq18rkqpllo"]
+
+[ext_resource type="Script" uid="uid://cj8co78n3mvtu" path="res://transition.gd" id="1_pj2mc"]
+[ext_resource type="Texture2D" uid="uid://3ak5yjwx7h6v" path="res://transition.png" id="2_4r5tf"]
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -592.0
+offset_top = -353.0
+offset_right = 598.0
+offset_bottom = 334.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_pj2mc")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -592.0
+offset_top = -322.5
+offset_right = 580.0
+offset_bottom = 336.5
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_4r5tf")
+expand_mode = 1
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -590.0
+offset_top = -331.5
+offset_right = 592.0
+offset_bottom = 342.5
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
