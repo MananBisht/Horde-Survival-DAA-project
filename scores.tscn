@@ -1,0 +1,81 @@
+[gd_scene load_steps=6 format=3 uid="uid://c7ovfx6upeglq"]
+
+[ext_resource type="Script" uid="uid://b6pgmf8cqc23v" path="res://scores.gd" id="1_s5dus"]
+[ext_resource type="Texture2D" uid="uid://5rgdsdamrmr2" path="res://blurred-image.png" id="2_6etf6"]
+[ext_resource type="FontFile" uid="uid://dhfrbavpiig14" path="res://Zombies.ttf" id="2_wy5b0"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_46pmd"]
+texture = ExtResource("2_6etf6")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6etf6"]
+bg_color = Color(0.973535, 0.9735351, 0.973535, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+
+[node name="scores" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1157.0
+offset_bottom = 653.0
+script = ExtResource("1_s5dus")
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 0
+offset_left = -109.0
+offset_top = -40.0
+offset_right = 1243.0
+offset_bottom = 679.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_46pmd")
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -143.5
+offset_top = -236.5
+offset_right = 127.5
+offset_bottom = -139.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("2_wy5b0")
+theme_override_font_sizes/font_size = 71
+text = "HighScores"
+horizontal_alignment = 1
+
+[node name="ItemList" type="ItemList" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -325.5
+offset_top = -154.5
+offset_right = 300.5
+offset_bottom = 219.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Button" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -155.5
+offset_top = 221.5
+offset_right = 111.5
+offset_bottom = 278.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_wy5b0")
+theme_override_font_sizes/font_size = 41
+theme_override_styles/normal = SubResource("StyleBoxFlat_6etf6")
+text = "back"
